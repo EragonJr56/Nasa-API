@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galeri Astronomi NASA</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Galeri Astronomi NASA</h1>
+    </header>
+
+    <section class="date-picker">
+      <label for="date">Pilih Tanggal Lain:</label>
+      <input type="date" id="date">
+      <button id="loadData">Lihat Gambar/Video</button>
+    </section>
+
+    <section class="content">
+      <h2 id="title">...</h2>
+      <div class="media-box">
+        <!-- Gambar -->
+        <img id="apodImage" src="" alt="" style="display:block;">
+
+        <!-- Video -->
+        <iframe id="apodVideo" src="" frameborder="0" allowfullscreen style="display:none;"></iframe>
+      </div>
+      <p id="description">
+        ...
+      </p>
+      <p class="date" id="apodDate">...</p>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
